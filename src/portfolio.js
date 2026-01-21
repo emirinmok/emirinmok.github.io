@@ -7,27 +7,27 @@ const settings = {
 
 //SEO Related settings
 const seo = {
-  title: "Ashutosh's Portfolio",
+  title: "Emirin's Portfolio",
   description:
-    "A passionate individual who always thrives to work on end to end products which develop sustainable and scalable social and technical systems to create impact.",
+    "Software Engineering student passionate about web development, data analytics, and building practical applications.",
   og: {
-    title: "Ashutosh Hathidara Portfolio",
+    title: "Emirin Mok Portfolio",
     type: "website",
-    url: "http://ashutoshhathidara.com/",
+    url: "https://emirinmok.github.io",
   },
 };
 
 //Home Page
 const greeting = {
-  title: "Ashutosh Hathidara",
-  logo_name: "AshutoshHathidara",
-  nickname: "layman_brother",
+  title: "Hi, I'm Emirin Mok👋",
+  logo_name: "EmirinMok",
+  nickname: "emirinmok",
   subTitle:
-    "A passionate individual who always thrives to work on end to end products which develop sustainable and scalable social and technical systems to create impact.",
+    "Software Engineering student with interest in full-stack development, data analytics, and building clean, user-focused applications.",
   resumeLink:
     "https://drive.google.com/file/d/1bXRknv_h-XI_3CQ3SGPteGODtvEb7YvI/view?usp=sharing",
-  portfolio_repository: "https://github.com/ashutosh1919/masterPortfolio",
-  githubProfile: "https://github.com/ashutosh1919",
+  portfolio_repository: "https://github.com/emirinmok/portfolio",
+  githubProfile: "https://github.com/emirinmok",
 };
 
 const socialMediaLinks = [
@@ -42,57 +42,33 @@ const socialMediaLinks = [
 
   {
     name: "Github",
-    link: "https://github.com/ashutosh1919",
+    link: "https://github.com/emirinmok",
     fontAwesomeIcon: "fa-github", // Reference https://fontawesome.com/icons/github?style=brands
     backgroundColor: "#181717", // Reference https://simpleicons.org/?q=github
   },
   {
     name: "LinkedIn",
-    link: "https://www.linkedin.com/in/ashutosh1919/",
+    link: "https://www.linkedin.com/in/emirinmok/",
     fontAwesomeIcon: "fa-linkedin-in", // Reference https://fontawesome.com/icons/linkedin-in?style=brands
     backgroundColor: "#0077B5", // Reference https://simpleicons.org/?q=linkedin
   },
   {
-    name: "YouTube",
-    link: "https://youtube.com/c/DevSense19",
-    fontAwesomeIcon: "fa-youtube", // Reference https://fontawesome.com/icons/youtube?style=brands
-    backgroundColor: "#FF0000", // Reference https://simpleicons.org/?q=youtube
-  },
-  {
     name: "Gmail",
-    link: "mailto:ashutoshhathidara98@gmail.com",
+    link: "mailto:emirinmokwork@gmail.com",
     fontAwesomeIcon: "fa-google", // Reference https://fontawesome.com/icons/google?style=brands
     backgroundColor: "#D14836", // Reference https://simpleicons.org/?q=gmail
-  },
-  {
-    name: "X-Twitter",
-    link: "https://twitter.com/ashutosh_1919",
-    fontAwesomeIcon: "fa-x-twitter", // Reference https://fontawesome.com/icons/x-twitter?f=brands&s=solid
-    backgroundColor: "#000000", // Reference https://simpleicons.org/?q=x
-  },
-  {
-    name: "Facebook",
-    link: "https://www.facebook.com/laymanbrother.19/",
-    fontAwesomeIcon: "fa-facebook-f", // Reference https://fontawesome.com/icons/facebook-f?style=brands
-    backgroundColor: "#1877F2", // Reference https://simpleicons.org/?q=facebook
-  },
-  {
-    name: "Instagram",
-    link: "https://www.instagram.com/layman_brother/",
-    fontAwesomeIcon: "fa-instagram", // Reference https://fontawesome.com/icons/instagram?style=brands
-    backgroundColor: "#E4405F", // Reference https://simpleicons.org/?q=instagram
   },
 ];
 
 const skills = {
   data: [
     {
-      title: "Data Science & AI",
-      fileName: "DataScienceImg",
+      title: "Programming & Web Development",
+      fileName: "FullStackImg",
       skills: [
-        "⚡ Developing highly scalable production ready models for various deeplearning and statistical use cases",
-        "⚡ Experience of working with Computer Vision and NLP projects",
-        "⚡ Complex quantitative modelling for dynamic forecasting and time series analysis",
+        "⚡ Building responsive web applications using React",
+        "⚡ Creating REST APIs with Node.js & Express",
+        "⚡ Working with databases like MongoDB & MySQL",
       ],
       softwareSkills: [
         {
@@ -141,21 +117,21 @@ const skills = {
       ],
       softwareSkills: [
         {
-          skillName: "HTML5",
+          skillName: "Java",
           fontAwesomeClassname: "simple-icons:html5",
           style: {
             color: "#E34F26",
           },
         },
         {
-          skillName: "CSS3",
+          skillName: "HTML5",
           fontAwesomeClassname: "fa-css3",
           style: {
             color: "#1572B6",
           },
         },
         {
-          skillName: "Sass",
+          skillName: "CSS3",
           fontAwesomeClassname: "simple-icons:sass",
           style: {
             color: "#CC6699",
@@ -184,21 +160,21 @@ const skills = {
           },
         },
         {
-          skillName: "NPM",
+          skillName: "MongoDB",
           fontAwesomeClassname: "simple-icons:npm",
           style: {
             color: "#CB3837",
           },
         },
         {
-          skillName: "Yarn",
+          skillName: "PHP",
           fontAwesomeClassname: "simple-icons:yarn",
           style: {
             color: "#2C8EBB",
           },
         },
         {
-          skillName: "Gatsby",
+          skillName: "Laravel",
           fontAwesomeClassname: "simple-icons:gatsby",
           style: {
             color: "#663399",
@@ -380,13 +356,13 @@ const competitiveSites = {
 const degrees = {
   degrees: [
     {
-      title: "Indian Institute of Information Technology Kurnool",
-      subtitle: "B.Tech. in Computer Engineering",
-      logo_path: "iiitk_logo.png",
-      alt_name: "IIITDM Kurnool",
-      duration: "2016 - 2020",
+      title: "Universiti Malaysia Pahang Al-Sultan Abdullah",
+      subtitle: "Bachelor of Computer Science (Software Engineering) with Honours",
+      logo_path: "https://mycas.educationmalaysia.gov.my/media/catalog/product/cache/3/image/9df78eab33525d08d6e5fb8d27136e95/u/n/universiti_malaysia_pahang_ump_3.jpg",
+      alt_name: "University",
+      duration: "2022 - 2026",
       descriptions: [
-        "⚡ I have studied basic software engineering subjects like DS, Algorithms, DBMS, OS, CA, AI etc.",
+        "⚡ Studying core software engineering subjects such as Data Structures, Databases, and Web Development.",
         "⚡ Apart from this, I have done courses on Deep Learning, Data Science, Cloud Computing and Full Stack Development.",
         "⚡ I was selected for Merit cum Means Scholarship which is given to top 10% of students in college. I have received award from respected director for consistently best performance in academics.",
       ],
@@ -686,7 +662,7 @@ const experience = {
 const projectsHeader = {
   title: "Projects",
   description:
-    "My projects makes use of vast variety of latest technology tools. My best experience is to create Data Science projects and deploy them to web applications using cloud infrastructure.",
+    "Some of the projects I have built during my studies and training.",
   avatar_image_path: "projects_image.svg",
 };
 
